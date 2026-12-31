@@ -1,0 +1,23 @@
+{
+  "scope": "deterministic structural tests, no model inference",
+  "checks": {
+    "three_active": true,
+    "conflict_quarantined": true,
+    "unverified_excluded": true,
+    "stale_archived": true,
+    "order_invariant": true,
+    "startup_excludes_candidates": true,
+    "index_idempotent": true,
+    "index_reload": true,
+    "same_domain_pollution": true,
+    "scoring_oracle": true,
+    "missing_not_abstain": true,
+    "wrong_answer_detected": true,
+    "same_c_d_payload": true,
+    "same_a_d0_payload": true,
+    "new_seeds": true,
+    "external_blocked": true
+  },
+  "passed": 16,
+  "total": 16
+}
